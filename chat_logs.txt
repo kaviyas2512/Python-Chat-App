@@ -1,0 +1,38 @@
+[2025-10-15 12:12:00] ✅ Kaviya joined the chat!
+[2025-10-15 12:12:25] ✅ Kavi joined the chat!
+[2025-10-15 12:13:22] Kaviya: Hi Kavi
+[2025-10-15 12:13:35] Kavi: Hi Kaviya
+[2025-10-15 12:14:07] ❌ Kaviya left the chat.
+[2025-10-15 12:14:14] ❌ Kavi left the chat.
+[2025-10-15 14:49:59] ✅ Kaviya joined the chat!
+[2025-10-15 14:50:14] ✅ Siva joined the chat!
+[2025-10-15 14:50:32] Kaviya: Hi
+[2025-10-15 14:50:49] Siva: Hi, how are you Kaviya?
+[2025-10-15 14:51:24] Kaviya: Siva 
+[2025-10-15 14:51:45] Kaviya: are you there
+[2025-10-15 14:51:54] /exit
+[2025-10-15 14:51:54] ❌ Kaviya left the chat.
+[2025-10-15 14:52:16] /exit
+[2025-10-15 14:52:16] ❌ Siva left the chat.
+[2025-10-26 15:41:46] ✅ Kaviya joined the chat!
+[2025-10-26 15:42:00] ✅ Oviya joined the chat!
+[2025-10-26 15:42:17] Kaviya: hi
+[2025-10-26 15:42:27] Oviya: hello
+[2025-10-26 15:42:55] Kaviya: hiii
+[2025-10-26 15:43:14] Kaviya: hello
+[2025-10-26 15:43:25] /exit
+[2025-10-26 15:43:25] ❌ Kaviya left the chat.
+[2025-10-26 15:43:35] /exit
+[2025-10-26 15:43:35] ❌ Oviya left the chat.
+[2025-10-27 12:53:56] ✅ Kaviya joined the chat!
+[2025-10-27 12:54:52] ✅ Oviya joined the chat!
+[2025-10-27 12:55:40] ✅ Madhan joined the chat!
+[2025-10-27 12:57:32] Kaviya: Hi guys, How are you?
+[2025-10-27 12:58:12] Oviya: Hi Kaviya, Fine and U
+[2025-10-27 13:01:27] Madhan: Hi Kaviya. 
+[2025-10-27 13:02:53] /exit
+[2025-10-27 13:03:54] ❌ Kaviya left the chat.
+[2025-10-27 13:05:16] /exit
+[2025-10-27 13:06:17] ❌ Oviya left the chat.
+[2025-10-27 13:07:50] /exit
+[2025-10-27 13:07:53] ❌ Madhan left the chat.
